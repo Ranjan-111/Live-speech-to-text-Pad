@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speech-to-Text Pad</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+    
+    <div class="app-container">
+        <header>
+            <h1>Speech-to-Text Pad</h1>
+        </header>
+
+        <main>
+            <div class="controls-wrapper centered">
+                <div class="main-control">
+                    <!-- From Uiverse.io by sahilxkhadka --> 
+                    <input type="checkbox" id="checkbox">
+                    <label class="switch" for="checkbox">
+                      <div class="mic-on">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-mic-fill" viewBox="0 0 16 16"> <path d="M5 3a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0V3z"></path> <path d="M3.5 6.5A.5.5 0 0 1 4 7v1a4 4 0 0 0 8 0V7a.5.5 0 0 1 1 0v1a5 5 0 0 1-4.5 4.975V15h3a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1h3v-2.025A5 5 0 0 1 3 8V7a.5.5 0 0 1 .5-.5z"></path> </svg>
+                      </div>
+                      <div class="mic-off">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-mic-mute-fill" viewBox="0 0 16 16"> <path d="M13 8c0 .564-.094 1.107-.266 1.613l-.814-.814A4.02 4.02 0 0 0 12 8V7a.5.5 0 0 1 1 0v1zm-5 4c.818 0 1.578-.245 2.212-.667l.718.719a4.973 4.973 0 0 1-2.43.923V15h3a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1h3v-2.025A5 5 0 0 1 3 8V7a.5.5 0 0 1 1 0v1a4 4 0 0 0 4 4zm3-9v4.879L5.158 2.037A3.001 3.001 0 0 1 11 3z"></path>  </svg>
+                      </div>
+                    </label>
+                    <div class="status-text" id="status-display">Click to start listening</div>
+                </div>
+            </div>
+
+            <div class="transcription-area glass-panel">
+                <textarea id="live-text" placeholder="Live transcribed text appears here..."></textarea>
+                <div class="action-bar">
+                    <button id="btn-save" class="btn accent">Save Text</button>
+                    <button id="btn-copy" class="btn ghost">Copy</button>
+                    <button id="btn-clear" class="btn ghost">Clear</button>
+                </div>
+            </div>
+
+            <div class="notes-section glass-panel">
+                <h2>Saved Texts</h2>
+                <ul id="notes-list" class="notes-list">
+                    <li class="empty-state">No saved texts yet...</li>
+                </ul>
+            </div>
+        </main>
+    </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
